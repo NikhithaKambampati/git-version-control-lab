@@ -1,3 +1,5 @@
 Git Lab Experiment
 Version Control Practice
 Feature update branch changes
+Bug fix applied to project
+
